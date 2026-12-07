@@ -90,7 +90,7 @@ PP-IOD-objects365-pretrained/
 ```
 
 
-## Training P2IOD
+## Training PP-IOD
 
 We provide training code for both single-step and multi-step scenarios.
 ```bash
